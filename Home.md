@@ -35,7 +35,22 @@ This project utilizes a React/Redux front end and Node.js/Express backend. Users
 * Build up front end routing to navigate from splash page to the dashboard, election show, map show, elected official show. Start on visual skeleton of dashboard - **Michael** 
 
 ## Day 2:
-* Discuss with team on day 1 to outline the rest of the week. 
+* Integrate the response from Google civics with the map that was finished on day 1 to get a responsive map based on user input (include on dashboard with route to map show page) - **Nick**
+* Finish out the dashboard to show the basic information gained from civics API (lists of elections - **Michael**, list of representatives - **Lawrence**) provide links and routes to show pages.
+
+## Day 3:
+* Make a decision on css styling to make a uniformed look - **ALL*
+* Work on individual show pages for elections, representatives, map (should be done already *fingers crossed) **responsibilities yesterday**
+* If all the functionality is complete for the website, we'll move to User Auth. Discuss exactly what can or should be stored in our DB - **ALL**
+
+## Day 4:
+* Build backend auth - **Lawrence**
+* Build front end auth  - **Michael**
+* Work on styling the site to match what was discussed on day 3 - **Nick**
+
+## Day 5: 
+* All hands on deck to figure out an email notification function that we can integrate into our app. **ALL**
+
 
 
 
