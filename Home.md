@@ -25,6 +25,19 @@ This project utilizes a React/Redux front end and Node.js/Express backend. Users
 * Accessing and sorting information gained from Google civics API
 * Creating a functional user auth that can store information gained from APIs
 
+## Group Members and Work Breakdown:
+### Nick Janaro, Michael Kim, Lawrence Menyah
+
+## Day 1:
+* Getting familiar with Google civics API - **All**
+* Build a map component that can display a route between two locations (integrate Google maps & directions) - **Nick**
+* Design and build a splash page that takes a users address and saves it to redux store (integrate Google civics) - **Lawrence**
+* Build up front end routing to navigate from splash page to the dashboard, election show, map show, elected official show. Start on visual skeleton of dashboard - **Michael** 
+
+## Day 2:
+* Discuss with team on day 1 to outline the rest of the week. 
+
+
 
 
 
