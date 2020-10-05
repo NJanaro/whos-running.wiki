@@ -26,7 +26,7 @@ This project utilizes a React/Redux front end and Node.js/Express backend. Users
 * Creating a functional user auth that can store information gained from APIs
 
 ## Group Members and Work Breakdown:
-### Nick Janaro, Michael Kim, Lawrence Menyah
+### Nick Janaro (flex/team lead), Michael Kim (front end/flex), Lawrence Menyah (backend/flex)
 
 ## Day 1:
 * Getting familiar with Google civics API - **All**
