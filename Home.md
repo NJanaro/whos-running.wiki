@@ -39,9 +39,10 @@ This project utilizes a React/Redux front end and Node.js/Express backend. Users
 * Finish out the dashboard to show the basic information gained from civics API (lists of elections - **Michael**, list of representatives - **Lawrence**) provide links and routes to show pages.
 
 ## Day 3:
-* Make a decision on css styling to make a uniformed look - **ALL*
+* Make a decision on css styling to make a uniformed look - **ALL**
 * Work on individual show pages for elections, representatives, map (should be done already *fingers crossed) **responsibilities yesterday**
-* If all the functionality is complete for the website, we'll move to User Auth. Discuss exactly what can or should be stored in our DB - **ALL**
+* If all the functionality is complete for the website, we'll move to User Auth. Discuss exactly what can or should be stored in our DB - 
+ **ALL**
 
 ## Day 4:
 * Build backend auth - **Lawrence**
